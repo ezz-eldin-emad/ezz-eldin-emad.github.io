@@ -4,8 +4,8 @@
   "about": {
     "_comment": "Personal information displayed in Hero and About sections",
     "name": "Ezz Eldin Emad",
-    "title": "Machine Learning Engineer",
-    "bio": "Computing & Data Science student at Alexandria University who builds machine learning systems end to end — from data preparation and model comparison to evaluation, quantization and a deployed interface. Recent work spans computer vision on GTSRB, a bilingual agentic RAG assistant for medical information, and job-market analytics. Comfortable across Python, SQL, TensorFlow, PyTorch and scikit-learn, with deployment through Streamlit, FastAPI and TensorFlow Lite.",
+    "title": "AI/ML Engineer — LLM Applications, RAG & Agents",
+    "bio": "Final-year Computing & Data Science student at Alexandria University (expected 2027, GPA 3.495/4.00) building AI systems end to end — from data preparation and model comparison to evaluation, quantization and a deployed interface. My focus is Arabic/English LLM applications: agentic RAG, retrieval with verifiable sources, and guardrails. Recent work spans a bilingual Medical Agentic RAG assistant, computer vision on GTSRB (96.97% Top-1, TensorFlow Lite deployment), and job-market analytics. I am Team Leader and AI Team Leader of Hujja, our graduation project: an Arabic-first legal operations platform for Egyptian law firms. Open to AI/ML engineering internships in Alexandria or remote.",
     "location": "Alexandria, Egypt",
     "email": "ezz.eldin.emad@outlook.com",
     "phone": "+201208094900",
@@ -43,6 +43,32 @@
         "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
       }
     ],
+    "LLM & Agentic AI": [
+      {
+        "name": "Retrieval-Augmented Generation (RAG)",
+        "icon": null
+      },
+      {
+        "name": "LLM Agents",
+        "icon": null
+      },
+      {
+        "name": "Qdrant",
+        "icon": null
+      },
+      {
+        "name": "LiteLLM",
+        "icon": null
+      },
+      {
+        "name": "Hugging Face",
+        "icon": null
+      },
+      {
+        "name": "NLP",
+        "icon": null
+      }
+    ],
     "Data Science & AI": [
       {
         "name": "TensorFlow",
@@ -74,6 +100,14 @@
       },
       {
         "name": "Seaborn",
+        "icon": null
+      },
+      {
+        "name": "OpenCV",
+        "icon": null
+      },
+      {
+        "name": "Keras",
         "icon": null
       }
     ],
@@ -135,6 +169,10 @@
     ],
     "Soft Skills": [
       {
+        "name": "Team Leadership",
+        "icon": null
+      },
+      {
         "name": "Problem Solving",
         "icon": null
       },
@@ -153,6 +191,25 @@
     ]
   },
   "projects": [
+    {
+      "title": "Hujja — Intelligent Legal Operations Platform (Graduation Project)",
+      "description": "Team Leader and AI Team Leader for an Arabic-first legal operations platform for Egyptian law firms: source-verifiable AI legal research over Egyptian legislation and court judgments, Arabic OCR document management, drafting and case-analysis agents, legislative-change alerts, and lawyer review of every AI output. Project I — research, comparative analysis of legal AI systems, requirements and architecture — is complete; implementation and evaluation are under way in Project II with a planned FastAPI + LangGraph + PostgreSQL/pgvector AI service.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "RAG",
+        "LLM Agents",
+        "PostgreSQL",
+        "pgvector",
+        "Arabic OCR",
+        "AWS"
+      ],
+      "github_url": null,
+      "demo_url": null,
+      "image": null,
+      "date": "2026-12"
+    },
     {
       "title": "Traffic Sign Recognition — 43 Classes",
       "description": "Team capstone building an end-to-end GTSRB classifier: benchmarked classical ML against deep learning, then quantized the best model to TensorFlow Lite — the Int8 build is 254 KB and runs at 1.9 ms per image (519 images/s) at 97.08% Top-1. My scope: EDA and data preparation, classical baselines (HOG+SVM 63.2%), transfer learning with MobileNetV3-Small (90.8% Top-1), the evaluation suite (Top-5, robustness, latency, throughput), Grad-CAM explanations and the Streamlit app.",
@@ -258,19 +315,20 @@
       "location": "Alexandria, Egypt",
       "start_date": "2023",
       "end_date": "2027",
-      "description": "Currently in the final year of the B.Sc. programme (expected graduation 2027).",
+      "description": "Final year of the B.Sc. programme (expected graduation June 2027). Team Leader and AI Team Leader of the Hujja graduation project.",
       "relevant_coursework": [
-        "Data Structures & Algorithms",
-        "Machine Learning",
-        "Database Systems",
-        "Distributed Processing",
-        "Data Visualization",
-        "Data Analysis",
-        "Calculus",
+        "Supervised & Unsupervised Learning",
+        "Neural Networks",
+        "Data Mining",
+        "Search & Logic",
+        "Probability & Statistics",
         "Linear Algebra",
-        "Discrete Mathematics"
+        "SQL",
+        "Cloud Computing",
+        "Data Structures & Algorithms",
+        "Database Systems"
       ],
-      "gpa": "3.49"
+      "gpa": "3.495/4.00"
     }
   ],
   "experience": [
