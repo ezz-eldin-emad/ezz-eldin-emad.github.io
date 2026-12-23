@@ -18,6 +18,9 @@
     function initContactForm() {
         var form = document.getElementById('contact-form');
         if (!form) return;
+        // Guard against double-init (self-init below plus any main.js call)
+        if (form.dataset.contactInit === 'true') return;
+        form.dataset.contactInit = 'true';
 
         var nameField = document.getElementById('name');
         var emailField = document.getElementById('email');
@@ -168,5 +171,12 @@
 
     // Expose init function globally so main.js can call it after rendering the template
     window.initContactForm = initContactForm;
+
+    // Self-initialize: the form is static HTML, so don't rely on main.js.
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initContactForm);
+    } else {
+        initContactForm();
+    }
 
 })();
