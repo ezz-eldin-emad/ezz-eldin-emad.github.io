@@ -1,48 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- SEO Meta Tags -->
-  <title>Ezz Eldin Emad — AI/ML Engineer (LLM, RAG & Agents)</title>
-  <meta name="description"
-    content="Portfolio of Ezz Eldin Emad — final-year Computing & Data Science student at Alexandria University and AI/ML engineer building Arabic/English LLM applications, agentic RAG systems, and deployed ML models.">
-  <meta name="keywords"
-    content="AI engineer, machine learning, LLM, RAG, AI agents, computer vision, Qdrant, FastAPI, TensorFlow, PyTorch, portfolio, Ezz Eldin Emad, Alexandria University">
+  <title>Ezz Eldin Emad — AI/ML Engineer (LLM, RAG &amp; Agents)</title>
+  <meta name="description" content="Portfolio of Ezz Eldin Emad — final-year Computing &amp; Data Science student at Alexandria University and AI/ML engineer building Arabic/English LLM applications, agentic RAG systems, and deployed ML models. Open to AI/ML internships in Alexandria or remote.">
+  <meta name="keywords" content="AI engineer, machine learning, LLM, RAG, AI agents, LangGraph, Qdrant, computer vision, FastAPI, TensorFlow, PyTorch, Ezz Eldin Emad, Alexandria University">
   <meta name="author" content="Ezz Eldin Emad">
   <meta name="robots" content="index, follow">
-
-  <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ezz-eldin-emad.github.io/">
-  <meta property="og:title" content="Ezz Eldin Emad — AI/ML Engineer (LLM, RAG & Agents)">
-  <meta property="og:description"
-    content="Final-year Computing & Data Science student at Alexandria University building Arabic/English LLM applications, agentic RAG systems, and deployed ML models.">
-  <meta property="og:image" content="assets/images/profile.jpg">
-
-  <!-- Twitter Card -->
+  <meta property="og:title" content="Ezz Eldin Emad — AI/ML Engineer (LLM, RAG &amp; Agents)">
+  <meta property="og:description" content="Final-year Computing &amp; Data Science student at Alexandria University building Arabic/English LLM applications, agentic RAG systems, and deployed ML models. Open to AI/ML internships in Alexandria or remote.">
+  <meta property="og:image" content="https://ezz-eldin-emad.github.io/assets/images/profile.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ezz Eldin Emad — AI/ML Engineer (LLM, RAG & Agents)">
-  <meta name="twitter:description"
-    content="Final-year Computing & Data Science student at Alexandria University building Arabic/English LLM applications, agentic RAG systems, and deployed ML models.">
-  <meta name="twitter:image" content="assets/images/profile.jpg">
-
-  <!-- Favicon -->
+  <meta name="twitter:title" content="Ezz Eldin Emad — AI/ML Engineer (LLM, RAG &amp; Agents)">
+  <meta name="twitter:description" content="Arabic/English LLM applications, agentic RAG, and deployed ML models. Open to AI/ML internships in Alexandria or remote.">
+  <meta name="twitter:image" content="https://ezz-eldin-emad.github.io/assets/images/profile.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-
-  <!-- Theme (loads FIRST to prevent flash of wrong theme) -->
   <script src="js/theme.js"></script>
-
-  <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
-
-  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,252 +31,424 @@
     "name": "Ezz Eldin Emad",
     "url": "https://ezz-eldin-emad.github.io/",
     "jobTitle": "AI/ML Engineer",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Alexandria University"
-    },
+    "email": "mailto:ezz.eldin.emad@outlook.com",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Alexandria University" },
     "knowsAbout": ["Machine Learning", "Large Language Models", "AI Agents", "Retrieval-Augmented Generation", "Computer Vision", "Python", "FastAPI", "TensorFlow", "PyTorch"],
-    "sameAs": [
-      "https://github.com/ezz-eldin-emad",
-      "https://linkedin.com/in/ezz-eldin-emad"
-    ]
+    "sameAs": ["https://github.com/ezz-eldin-emad", "https://linkedin.com/in/ezz-eldin-emad"]
   }
   </script>
 </head>
-
 <body>
-  <!-- Skip to main content (accessibility) -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ============================================
-       Navigation
-       ============================================ -->
-  <header>
-    <nav id="navbar" role="navigation" aria-label="Main navigation">
-      <div class="nav-container">
-        <a href="#hero" class="nav-logo" aria-label="Go to top">Ezz Eldin Emad</a>
-
-        <!-- Desktop Navigation -->
-        <ul class="nav-links" id="nav-links">
-          <!-- Populated dynamically by main.js based on sections-config.json -->
-        </ul>
-
-        <!-- Right side: theme toggle + mobile hamburger -->
-        <div class="nav-right">
-          <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
-            <!-- Icon set by theme.js -->
-          </button>
-          <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false"
-            aria-controls="mobile-menu">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Mobile Menu -->
-      <div id="mobile-menu" class="mobile-menu" role="menu" aria-hidden="true">
-        <div id="mobile-menu" class="mobile-menu" role="menu" aria-hidden="true">
-          <!-- Populated dynamically by main.js -->
-        </div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo">Ezz Eldin Emad</a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme"></button>
+        <button id="mobile-menu-btn" class="icon-btn menu-btn" type="button" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </nav>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
   </header>
 
-  <!-- ============================================
-       Main Content
-       ============================================ -->
   <main id="main-content">
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="hero container" aria-label="Introduction">
+      <img class="hero-photo" src="assets/images/profile.jpg" alt="Portrait of Ezz Eldin Emad" width="112" height="112">
+      <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Open to AI/ML internships — Alexandria / Remote</p>
+      <h1>Ezz Eldin Emad</h1>
+      <p class="hero-role">AI/ML Engineer — LLM Applications, RAG &amp; Agents</p>
+      <p class="hero-value">I build Arabic/English AI systems end to end — agentic RAG with verifiable sources and guardrails, and ML models evaluated, quantized, and deployed.</p>
+      <p class="hero-meta">Final-year B.Sc. Computing &amp; Data Science, Alexandria University · Expected Jun 2027 · GPA 3.495/4.00</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="assets/EZZ_ELDIN_EMAD_Resume.pdf" download>Download Resume</a>
+        <a class="btn" href="https://github.com/ezz-eldin-emad" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/ezz-eldin-emad" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:ezz.eldin.emad@outlook.com">Email</a>
+      </div>
+    </section>
 
-    <!-- Dynamic Content Area -->
-    <div id="dynamic-sections"></div>
+    <!-- ================= FEATURED WORK ================= -->
+    <section id="work" class="section container" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Featured Work</h2>
+        <p>Four projects that show how I design, evaluate, and ship AI systems — not just train models.</p>
+      </div>
 
-  </main>
-
-  <!-- ============================================
-       Section Templates
-       ============================================ -->
-
-  <template id="hero-template">
-    <section id="hero" class="hero section-dynamic" aria-label="Introduction">
-      <div class="hero-content">
-        <div class="hero-profile">
-          <img id="hero-profile-img" src="assets/images/profile.jpg" alt="Ezz Eldin Emad" class="hero-avatar"
-            width="160" height="160" loading="eager">
+      <!-- Hujja (flagship) -->
+      <article class="project project--flagship">
+        <div class="project-body">
+          <p class="project-kicker">Graduation Project · Team Leader &amp; AI Team Leader · In progress</p>
+          <h3>Hujja — Intelligent Legal Operations Platform</h3>
+          <p>An Arabic-first legal operations platform for Egyptian law firms: matter/client/task management, deadlines, invoicing, HR/payroll, document management with Arabic OCR, and source-verifiable AI legal research over Egyptian legislation and judgments — with lawyer review of every AI output.</p>
+          <ul class="metrics" aria-label="Key facts">
+            <li><strong>8</strong> team members led</li>
+            <li><strong>Project I</strong> research &amp; design complete</li>
+            <li><strong>Project II</strong> implementation under way</li>
+          </ul>
+          <ul class="chips" aria-label="Technologies">
+            <li>Angular</li><li>ASP.NET Core</li><li>FastAPI</li><li>LangGraph</li><li>PostgreSQL / pgvector</li><li>Langfuse</li><li>Arabic OCR</li><li>AWS</li>
+          </ul>
+          <p class="project-status">Status: architecture and requirements are done; the stack above is the planned implementation, currently being built. No public demo yet.</p>
+          <details class="case">
+            <summary>Case study</summary>
+            <div class="case-body">
+              <h4>Problem</h4>
+              <p>Egyptian law firms run matters, deadlines, documents, and billing across disconnected tools, and generic legal-AI products are not built for Arabic sources or Egyptian legislation. AI answers without verifiable sources are unusable in legal work.</p>
+              <h4>My role</h4>
+              <p>Overall team leader and AI team leader of an 8-member team; broadly responsible for the Data Science, AI, and Agents parts.</p>
+              <h4>Key decisions</h4>
+              <p>Source-verifiable retrieval over Egyptian legislation and judgments instead of free-form generation; lawyer review/approval as a required step for AI outputs; a dedicated FastAPI AI service with LangGraph agent orchestration and Langfuse observability/evaluation, separate from the ASP.NET Core business backend; PostgreSQL with pgvector so operational data and embeddings live in one store.</p>
+              <h4>Evaluation &amp; results</h4>
+              <p>Project I delivered a comparative analysis of existing legal-AI/practice systems, requirements specification, and system architecture. Implementation and evaluation are Project II work, in progress — results will be published here when measured.</p>
+              <h4>Limitations</h4>
+              <p>Not yet deployed; Arabic OCR quality and retrieval accuracy over real firm documents still have to be proven in Project II evaluation.</p>
+            </div>
+          </details>
         </div>
-        <h1 class="hero-name" id="hero-name">Ezz Eldin Emad</h1>
-        <p class="hero-title" id="hero-title">AI/ML Engineer — LLM Applications, RAG &amp; Agents</p>
-        <p class="hero-bio" id="hero-bio">Final-year Computing &amp; Data Science student at Alexandria University building Arabic/English LLM applications, agentic RAG systems, and deployed ML models. Open to AI/ML internships in Alexandria or remote.</p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Get In Touch</a>
-          <a href="#projects" class="btn btn-outline">View Projects</a>
-          <a href="assets/EZZ_ELDIN_EMAD_Resume.pdf" id="hero-resume" class="btn btn-outline" download
-            aria-label="Download resume PDF">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              aria-hidden="true">
-              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
+        <figure class="diagram" aria-label="Planned Hujja architecture diagram">
+          <svg viewBox="0 0 520 300" role="img" aria-labelledby="hujja-diagram-title">
+            <title id="hujja-diagram-title">Planned architecture: Angular frontend, ASP.NET Core backend, FastAPI AI service with LangGraph agents, PostgreSQL with pgvector, Langfuse observability, on AWS</title>
+            <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-head"/></marker></defs>
+            <rect x="10" y="120" width="110" height="56" rx="10"/><text x="65" y="144">Angular</text><text x="65" y="162" class="svg-sub">frontend</text>
+            <rect x="170" y="120" width="130" height="56" rx="10"/><text x="235" y="144">ASP.NET Core</text><text x="235" y="162" class="svg-sub">business backend</text>
+            <rect x="350" y="40" width="160" height="56" rx="10"/><text x="430" y="64">FastAPI AI service</text><text x="430" y="82" class="svg-sub">LangGraph agents</text>
+            <rect x="350" y="200" width="160" height="56" rx="10"/><text x="430" y="224">PostgreSQL</text><text x="430" y="242" class="svg-sub">+ pgvector</text>
+            <rect x="170" y="200" width="130" height="56" rx="10"/><text x="235" y="224">Langfuse</text><text x="235" y="242" class="svg-sub">observability / evals</text>
+            <line x1="120" y1="148" x2="166" y2="148" marker-end="url(#arr)"/>
+            <line x1="300" y1="132" x2="346" y2="84" marker-end="url(#arr)"/>
+            <line x1="300" y1="164" x2="346" y2="216" marker-end="url(#arr)"/>
+            <line x1="400" y1="96" x2="300" y2="210" marker-end="url(#arr)"/>
+            <text x="260" y="24" class="svg-note">Planned architecture — Project II, in progress · AWS</text>
+          </svg>
+        </figure>
+      </article>
+
+      <div class="project-grid">
+        <!-- Medical Agentic RAG -->
+        <article class="project">
+          <figure class="diagram" aria-label="Medical Agentic RAG flow diagram">
+            <svg viewBox="0 0 520 190" role="img" aria-labelledby="rag-diagram-title">
+              <title id="rag-diagram-title">Flow: Telegram user, LLM routing and guardrails, Qdrant retrieval with multilingual embeddings, grounded answer or clarification</title>
+              <defs><marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-head"/></marker></defs>
+              <rect x="10" y="66" width="104" height="56" rx="10"/><text x="62" y="90">Telegram</text><text x="62" y="108" class="svg-sub">AR / EN user</text>
+              <rect x="150" y="66" width="130" height="56" rx="10"/><text x="215" y="90">LLM routing</text><text x="215" y="108" class="svg-sub">+ guardrails</text>
+              <rect x="316" y="66" width="120" height="56" rx="10"/><text x="376" y="90">Qdrant</text><text x="376" y="108" class="svg-sub">E5 embeddings</text>
+              <rect x="150" y="8" width="130" height="40" rx="10"/><text x="215" y="33">Clarify / gate</text>
+              <rect x="316" y="140" width="120" height="40" rx="10"/><text x="376" y="165">Grounded answer</text>
+              <line x1="114" y1="94" x2="146" y2="94" marker-end="url(#arr2)"/>
+              <line x1="280" y1="94" x2="312" y2="94" marker-end="url(#arr2)"/>
+              <line x1="215" y1="66" x2="215" y2="52" marker-end="url(#arr2)"/>
+              <line x1="376" y1="122" x2="376" y2="136" marker-end="url(#arr2)"/>
             </svg>
-            Resume
+          </figure>
+          <div class="project-body">
+            <p class="project-kicker">Personal Project · Sep 2026 · Deployed</p>
+            <h3>Medical Agentic RAG Assistant</h3>
+            <p>Arabic/English Telegram assistant for medical information with LLM query routing, Qdrant retrieval over multilingual E5 embeddings, query rewriting, relevance gating, clarification loops, and input/output guardrails.</p>
+            <ul class="metrics" aria-label="Key facts">
+              <li><strong>AR + EN</strong> bilingual</li>
+              <li><strong>FastAPI</strong> webhooks on Vercel</li>
+              <li><strong>Stateful</strong> sessions &amp; clinic booking</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>Python</li><li>Qdrant</li><li>LiteLLM</li><li>Groq</li><li>Hugging Face</li><li>FastAPI</li><li>Vercel</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://medical-agentic-rag-sandy.vercel.app" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/ezz-eldin-emad/medical-agentic-rag" target="_blank" rel="noopener">Source</a>
+            </p>
+            <details class="case">
+              <summary>Case study</summary>
+              <div class="case-body">
+                <h4>Problem</h4>
+                <p>Medical questions in Arabic and English need answers grounded in retrieved evidence, not confident free-form generation — and vague questions need clarification before retrieval, not after a wrong answer.</p>
+                <h4>My role</h4>
+                <p>Solo build: routing, retrieval, guardrails, deployment, and session/booking state.</p>
+                <h4>Key decisions</h4>
+                <p>Relevance gating so weak retrieval triggers a clarification loop instead of an ungrounded answer; multilingual E5 embeddings so one index serves both languages; persistent sessions and clinic booking state stored in Qdrant; LiteLLM/Groq for model access behind FastAPI Telegram webhooks on Vercel.</p>
+                <h4>Evaluation &amp; results</h4>
+                <p>Deployed and reachable through the live link above. Guardrails run on both input and output; no public accuracy benchmark is claimed for this project.</p>
+                <h4>Limitations</h4>
+                <p>Medical information only, not diagnosis; answer quality depends on the indexed corpus, and formal retrieval evaluation is future work.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- Traffic Sign -->
+        <article class="project">
+          <figure class="diagram" aria-label="Traffic sign recognition pipeline diagram">
+            <svg viewBox="0 0 520 190" role="img" aria-labelledby="traffic-diagram-title">
+              <title id="traffic-diagram-title">Pipeline: GTSRB images, model comparison, MobileNetV3-Small transfer learning, TensorFlow Lite quantization, Streamlit app with Grad-CAM</title>
+              <defs><marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-head"/></marker></defs>
+              <rect x="10" y="66" width="104" height="56" rx="10"/><text x="62" y="90">GTSRB</text><text x="62" y="108" class="svg-sub">43 classes</text>
+              <rect x="142" y="66" width="140" height="56" rx="10"/><text x="212" y="90">Model comparison</text><text x="212" y="108" class="svg-sub">ML vs CNN vs transfer</text>
+              <rect x="310" y="66" width="120" height="56" rx="10"/><text x="370" y="90">TFLite</text><text x="370" y="108" class="svg-sub">Float16 / Int8</text>
+              <rect x="310" y="8" width="120" height="40" rx="10"/><text x="370" y="33">Grad-CAM</text>
+              <rect x="142" y="140" width="140" height="40" rx="10"/><text x="212" y="165">Streamlit · Top-3</text>
+              <line x1="114" y1="94" x2="138" y2="94" marker-end="url(#arr3)"/>
+              <line x1="282" y1="94" x2="306" y2="94" marker-end="url(#arr3)"/>
+              <line x1="370" y1="66" x2="370" y2="52" marker-end="url(#arr3)"/>
+              <line x1="310" y1="110" x2="286" y2="148" marker-end="url(#arr3)"/>
+            </svg>
+          </figure>
+          <div class="project-body">
+            <p class="project-kicker">AI Training Capstone · Sep 2026 · Deployed</p>
+            <h3>Intelligent Traffic Sign Recognition</h3>
+            <p>End-to-end 43-class GTSRB system comparing classical ML, a custom CNN, and MobileNetV3-Small transfer learning — then quantized to TensorFlow Lite and served with Grad-CAM explanations.</p>
+            <ul class="metrics" aria-label="Key metrics">
+              <li><strong>96.97%</strong> Top-1 accuracy</li>
+              <li><strong>95.78%</strong> Macro F1</li>
+              <li><strong>475 / 254 KB</strong> TFLite Float16 / Int8</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>Python</li><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>OpenCV</li><li>TensorFlow Lite</li><li>Grad-CAM</li><li>Streamlit</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://intelligent-traffic-sign-recognition-system.streamlit.app" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/ezz-eldin-emad/traffic-sign-recognition" target="_blank" rel="noopener">Source</a>
+            </p>
+            <details class="case">
+              <summary>Case study</summary>
+              <div class="case-body">
+                <h4>Problem</h4>
+                <p>Traffic-sign recognition has to be accurate across 43 similar classes and small/fast enough for edge deployment — a single accuracy number hides class imbalance and latency trade-offs.</p>
+                <h4>My role</h4>
+                <p>EDA and data preparation, classical baselines, transfer learning, the evaluation suite, Grad-CAM explanations, and the Streamlit app, within a team capstone.</p>
+                <h4>Key decisions</h4>
+                <p>Benchmarked classical ML (HOG+SVM) against a custom CNN and MobileNetV3-Small transfer learning instead of assuming deep learning wins; evaluated Top-5 accuracy, robustness, latency, and throughput alongside Top-1; shipped Float16 and Int8 TensorFlow Lite builds so the size/accuracy trade-off is explicit.</p>
+                <h4>Evaluation &amp; results</h4>
+                <p>96.97% Top-1 accuracy and 95.78% Macro F1; TFLite models at 475 KB (Float16) and 254 KB (Int8); Streamlit interface shows Top-3 predictions with Grad-CAM.</p>
+                <h4>Limitations</h4>
+                <p>GTSRB is a curated benchmark — real-world signs, weather, and camera conditions will degrade performance; no on-device camera test is claimed.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- Job Market -->
+        <article class="project">
+          <figure class="diagram" aria-label="Job market analysis pipeline diagram">
+            <svg viewBox="0 0 520 190" role="img" aria-labelledby="jobs-diagram-title">
+              <title id="jobs-diagram-title">Pipeline: scraped job listings from Egypt and Saudi Arabia, automated SQL pipeline, Plotly and Seaborn visualizations, seasonal and sector insights</title>
+              <defs><marker id="arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrow-head"/></marker></defs>
+              <rect x="10" y="66" width="120" height="56" rx="10"/><text x="70" y="90">9,500+ listings</text><text x="70" y="108" class="svg-sub">Egypt + KSA</text>
+              <rect x="166" y="66" width="130" height="56" rx="10"/><text x="231" y="90">SQL pipeline</text><text x="231" y="108" class="svg-sub">automated cleaning</text>
+              <rect x="332" y="66" width="150" height="56" rx="10"/><text x="407" y="90">12 visualizations</text><text x="407" y="108" class="svg-sub">Plotly / Seaborn</text>
+              <rect x="166" y="140" width="130" height="40" rx="10"/><text x="231" y="165">Seasonal trends</text>
+              <rect x="332" y="8" width="150" height="40" rx="10"/><text x="407" y="33">High-growth sectors</text>
+              <line x1="130" y1="94" x2="162" y2="94" marker-end="url(#arr4)"/>
+              <line x1="296" y1="94" x2="328" y2="94" marker-end="url(#arr4)"/>
+              <line x1="231" y1="122" x2="231" y2="136" marker-end="url(#arr4)"/>
+              <line x1="407" y1="66" x2="407" y2="52" marker-end="url(#arr4)"/>
+            </svg>
+          </figure>
+          <div class="project-body">
+            <p class="project-kicker">Team Project · May 2025 · Deployed</p>
+            <h3>Egypt &amp; KSA Job Market Analysis</h3>
+            <p>Collected and processed 9,500+ job listings from Egypt and Saudi Arabia through an automated SQL pipeline, uncovering seasonal hiring trends and high-growth sectors.</p>
+            <ul class="metrics" aria-label="Key metrics">
+              <li><strong>9,500+</strong> listings processed</li>
+              <li><strong>12</strong> visualizations</li>
+              <li><strong>2</strong> markets compared</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>Python</li><li>SQL</li><li>Web Scraping</li><li>Plotly</li><li>Seaborn</li><li>Streamlit</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://job-market-insights-analysis.streamlit.app" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/ezz-eldin-emad/Job-Market-Insights-analysis" target="_blank" rel="noopener">Source</a>
+            </p>
+            <details class="case">
+              <summary>Case study</summary>
+              <div class="case-body">
+                <h4>Problem</h4>
+                <p>Hiring demand across Egypt and Saudi Arabia is hard to compare from raw job boards: listings are messy, duplicated, and not structured for trend analysis.</p>
+                <h4>My role</h4>
+                <p>Team project; data collection/processing pipeline and analysis visualizations.</p>
+                <h4>Key decisions</h4>
+                <p>Automated SQL pipeline for cleaning and structuring scraped listings so the analysis is reproducible; per-market visualizations plus a cross-market comparison instead of one blended view.</p>
+                <h4>Evaluation &amp; results</h4>
+                <p>9,500+ listings processed; 12 Plotly/Seaborn visualizations covering seasonal hiring trends and high-growth sectors in both markets, served through a Streamlit app.</p>
+                <h4>Limitations</h4>
+                <p>Listings come from one job-board source, so coverage reflects that board's market share, not the whole labour market.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <!-- Archive -->
+      <h3 class="archive-title">More projects</h3>
+      <ul class="archive-list">
+        <li>
+          <div>
+            <h4>HR Employee Attrition Analysis</h4>
+            <p>1,470 employees analysed in Power BI/DAX; Sales Representatives at 39.8% attrition, overtime workers at 30.5%, against a 16.12% overall rate.</p>
+          </div>
+          <a href="https://github.com/DataMentes/hr-employee-attrition-analysis" target="_blank" rel="noopener">Source</a>
+        </li>
+        <li>
+          <div>
+            <h4>Fashion MNIST Classifier</h4>
+            <p>PyTorch 10-class classifier with Optuna hyperparameter search reaching 89.37% test accuracy, served via Streamlit.</p>
+          </div>
+          <span class="archive-links">
+            <a href="https://fashion-mnist-classifier-dense.streamlit.app" target="_blank" rel="noopener">Live</a>
+            <a href="https://github.com/ezz-eldin-emad/fashion-mnist-classifier-dense" target="_blank" rel="noopener">Source</a>
+          </span>
+        </li>
+        <li>
+          <div>
+            <h4>IoT Smart Pet Care System</h4>
+            <p>Led a team capstone: ESP32 sensing, MQTT + Supabase real-time monitoring, Flutter app and Flask backend with instant alerts.</p>
+          </div>
+          <a href="https://github.com/DataMentes/Smart-Pet-Care-System" target="_blank" rel="noopener">Source</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 id="skills-title">Skills</h2>
+        <p>Only what the projects above actually use.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>LLM &amp; Agentic AI</h3>
+          <ul class="chips"><li>RAG</li><li>LLM Agents</li><li>LangGraph</li><li>Qdrant</li><li>pgvector</li><li>LiteLLM</li><li>Hugging Face</li><li>NLP</li><li>Guardrails</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>ML &amp; Computer Vision</h3>
+          <ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>OpenCV</li><li>Keras</li><li>Grad-CAM</li><li>TensorFlow Lite</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Data &amp; Deployment</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>PostgreSQL</li><li>Pandas</li><li>NumPy</li><li>FastAPI</li><li>Flask</li><li>Streamlit</li><li>AWS</li><li>Git</li><li>Linux</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <div class="section-head"><h2 id="about-title">About</h2></div>
+      <div class="about-text">
+        <p>I'm a final-year Computing &amp; Data Science student at Alexandria University who builds AI systems end to end: data preparation, model comparison, evaluation, quantization, and a deployed interface people can actually open.</p>
+        <p>My focus is Arabic/English LLM applications — agentic RAG where answers are grounded in verifiable sources, with guardrails and clarification instead of confident guessing. Alongside that, I work in computer vision, where I care as much about Macro F1, latency, and model size as about headline accuracy.</p>
+        <p>I lead the 8-member team behind Hujja, our graduation project, and its AI work. I'm looking for an AI/ML internship in Alexandria or remote where I can ship LLM/RAG features with a real team.</p>
+      </div>
+    </section>
+
+    <!-- ================= BACKGROUND ================= -->
+    <section id="background" class="section container" aria-labelledby="background-title">
+      <div class="section-head"><h2 id="background-title">Background</h2></div>
+      <div class="background-grid">
+        <div class="bg-card">
+          <h3>Education</h3>
+          <p class="bg-main">B.Sc. Computing &amp; Data Science — Alexandria University</p>
+          <p class="bg-sub">Faculty of Computing and Data Science · Sep 2023 – Jun 2027 (expected) · GPA 3.495/4.00</p>
+          <p class="bg-note">Relevant coursework: Supervised/Unsupervised Learning, Neural Networks, Data Mining, Search &amp; Logic, Probability &amp; Statistics, Linear Algebra, SQL, Cloud Computing.</p>
+        </div>
+        <div class="bg-card">
+          <h3>Training &amp; Experience</h3>
+          <p class="bg-main">Advanced Data Science &amp; AI Training Program (TechTrek)</p>
+          <p class="bg-sub">Alexandria University · Aug – Sep 2026</p>
+          <p class="bg-note">ML, deep learning, NLP, SQL, cloud, deployment and MLOps; model evaluation, cross-validation and hyperparameter tuning through practical projects, ending in the traffic-sign capstone.</p>
+          <p class="bg-main">IoT Systems Development Field Training</p>
+          <p class="bg-sub">Alexandria University · Jul – Aug 2025</p>
+          <p class="bg-note">ESP32, sensors, PlatformIO/Wokwi, MQTT and cloud integration; led the Smart Pet Care team capstone.</p>
+        </div>
+        <div class="bg-card">
+          <h3>Certifications</h3>
+          <p class="bg-main">Machine Learning Specialization</p>
+          <p class="bg-sub">Stanford University &amp; DeepLearning.AI (Coursera) · 2024 · <a href="https://coursera.org/verify/specialization/4NV6BFXUNVES" target="_blank" rel="noopener">Verify</a></p>
+          <p class="bg-main">AWS Academy Cloud Foundations</p>
+          <p class="bg-sub">Amazon Web Services · 2025 · <a href="https://www.credly.com/go/oeQp46d4" target="_blank" rel="noopener">Verify</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <div class="section-head">
+        <h2 id="contact-title">Get In Touch</h2>
+        <p>Open to AI/ML engineering internships in Alexandria or remote — the fastest way to reach me is email or LinkedIn.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-direct">
+          <a class="contact-card-link" href="mailto:ezz.eldin.emad@outlook.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">ezz.eldin.emad@outlook.com</span>
           </a>
+          <a class="contact-card-link" href="https://linkedin.com/in/ezz-eldin-emad" target="_blank" rel="noopener">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/ezz-eldin-emad</span>
+          </a>
+          <a class="contact-card-link" href="https://github.com/ezz-eldin-emad" target="_blank" rel="noopener">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/ezz-eldin-emad</span>
+          </a>
+          <p class="contact-location">Alexandria, Egypt · Open to remote</p>
         </div>
-        <div class="hero-social" id="hero-social">
-          <!-- Social links populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="about-template">
-    <section id="about" class="section section-dynamic" aria-label="About me">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">About Me</h2>
-          <div class="section-accent"></div>
-        </div>
-        <p class="about-bio" id="about-bio">Loading...</p>
-        <div class="about-details" id="about-details">
-          <!-- Details populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="skills-template">
-    <section id="skills" class="section section-dynamic" aria-label="Technical skills">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Technical Skills</h2>
-          <div class="section-accent"></div>
-        </div>
-        <div id="skills-container">
-          <!-- Skills populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="projects-template">
-    <section id="projects" class="section section-dynamic" aria-label="Projects">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Selected Projects</h2>
-          <div class="section-accent"></div>
-        </div>
-        <div id="projects-container" class="projects-grid">
-          <!-- Projects populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="experience-template">
-    <section id="experience" class="section section-dynamic" aria-label="Work experience">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Work Experience</h2>
-          <div class="section-accent"></div>
-        </div>
-        <div id="experience-container" class="timeline">
-          <!-- Experience populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="education-template">
-    <section id="education" class="section section-dynamic" aria-label="Education">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Education</h2>
-          <div class="section-accent"></div>
-        </div>
-        <div id="education-container" class="timeline">
-          <!-- Education populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="certifications-template">
-    <section id="certifications" class="section section-dynamic" aria-label="Certifications">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Certifications</h2>
-          <div class="section-accent"></div>
-        </div>
-        <div id="certifications-container" class="cards-grid">
-          <!-- Certifications populated by JS -->
-        </div>
-      </div>
-    </section>
-  </template>
-
-  <template id="contact-template">
-    <section id="contact" class="section section-dynamic" aria-label="Contact form">
-      <div class="container container--narrow">
-        <div class="section-header">
-          <h2 class="section-title">Get In Touch</h2>
-          <div class="section-accent"></div>
-          <p class="section-subtitle">Let's collaborate on your next data project.</p>
-        </div>
-
-        <div class="contact-card">
-          <form id="contact-form" class="contact-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name" class="form-label">Full Name</label>
-                <input type="text" id="name" name="name" required class="form-input" placeholder="Ezz Eldin"
-                  autocomplete="name">
-              </div>
-              <div class="form-group">
-                <label for="email" class="form-label">Email Address</label>
-                <input type="email" id="email" name="email" required class="form-input" placeholder="hello@example.com"
-                  autocomplete="email">
-              </div>
-            </div>
-
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
             <div class="form-group">
-              <label for="subject" class="form-label">Subject</label>
-              <input type="text" id="subject" name="subject" required class="form-input" placeholder="Project Inquiry">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" required class="form-input" placeholder="Your name" autocomplete="name">
             </div>
-
             <div class="form-group">
-              <label for="message" class="form-label">Message</label>
-              <textarea id="message" name="message" rows="5" required class="form-input form-textarea"
-                placeholder="Tell me about your project..."></textarea>
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" required class="form-input" placeholder="hello@example.com" autocomplete="email">
             </div>
-
-            <!-- Honeypot (spam prevention) -->
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
-
-            <button type="submit" id="submit-btn" class="btn btn-primary btn-full">
-              <span id="submit-text">Send Message</span>
-              <span id="submit-loading" class="hidden" aria-live="polite">Sending...</span>
-            </button>
-
-            <div id="form-message" class="form-message hidden" role="alert" aria-live="polite"></div>
-          </form>
-        </div>
+          </div>
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" required class="form-input" placeholder="AI/ML internship opportunity">
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" rows="5" required class="form-input form-textarea" placeholder="Tell me about the role or project..."></textarea>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
+          <button type="submit" id="submit-btn" class="btn btn-primary btn-full">
+            <span id="submit-text">Send Message</span>
+            <span id="submit-loading" class="hidden" aria-live="polite">Sending...</span>
+          </button>
+          <div id="form-message" class="form-message hidden" role="alert" aria-live="polite"></div>
+        </form>
       </div>
     </section>
-  </template>
-
   </main>
 
-  <!-- ============================================
-       Footer
-       ============================================ -->
-  <footer class="footer" role="contentinfo">
+  <footer class="footer">
     <div class="container">
-      <p class="footer-text">&copy; <span id="current-year"></span> Ezz Eldin Emad. Crafted with Precision.</p>
+      <p>&copy; <span id="current-year">2026</span> Ezz Eldin Emad · AI/ML Engineer — LLM Applications, RAG &amp; Agents</p>
     </div>
   </footer>
 
-  <!-- JavaScript (deferred for performance; theme.js already loaded in head) -->
   <script src="js/utils.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/contact.js" defer></script>
 </body>
-
 </html>

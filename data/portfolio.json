@@ -1,6 +1,5 @@
 {
-  "_comment": "=== PORTFOLIO DATA FILE ===",
-  "_instructions": "Edit this file to update your portfolio content. No code changes needed!",
+  "_comment": "Portfolio data — mirrors the static content in index.html. Keep both in sync.",
   "about": {
     "_comment": "Personal information displayed in Hero and About sections",
     "name": "Ezz Eldin Emad",
@@ -8,44 +7,17 @@
     "bio": "Final-year Computing & Data Science student at Alexandria University (expected 2027, GPA 3.495/4.00) building AI systems end to end — from data preparation and model comparison to evaluation, quantization and a deployed interface. My focus is Arabic/English LLM applications: agentic RAG, retrieval with verifiable sources, and guardrails. Recent work spans a bilingual Medical Agentic RAG assistant, computer vision on GTSRB (96.97% Top-1, TensorFlow Lite deployment), and job-market analytics. I am Team Leader and AI Team Leader of Hujja, our graduation project: an Arabic-first legal operations platform for Egyptian law firms. Open to AI/ML engineering internships in Alexandria or remote.",
     "location": "Alexandria, Egypt",
     "email": "ezz.eldin.emad@outlook.com",
-    "phone": "+201208094900",
     "github": "https://github.com/ezz-eldin-emad",
     "linkedin": "https://linkedin.com/in/ezz-eldin-emad",
     "portfolio_url": "https://ezz-eldin-emad.github.io",
     "resume": "assets/EZZ_ELDIN_EMAD_Resume.pdf",
-    "profileImage": "assets/images/profile.jpg"
+    "profileImage": "assets/images/profile.jpg",
+    "availability": "Open to AI/ML internships — Alexandria / Remote"
   },
   "skills": {
-    "_comment": "Skills grouped by category. Each skill has: name, icon (optional URL from devicons CDN).",
-    "Languages & Databases": [
-      {
-        "name": "Python",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-      },
-      {
-        "name": "R",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg"
-      },
-      {
-        "name": "C",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
-      },
-      {
-        "name": "Java",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-      },
-      {
-        "name": "JavaScript",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
-      },
-      {
-        "name": "SQL",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
-      }
-    ],
     "LLM & Agentic AI": [
       {
-        "name": "Retrieval-Augmented Generation (RAG)",
+        "name": "RAG",
         "icon": null
       },
       {
@@ -53,7 +25,15 @@
         "icon": null
       },
       {
+        "name": "LangGraph",
+        "icon": null
+      },
+      {
         "name": "Qdrant",
+        "icon": null
+      },
+      {
+        "name": "pgvector",
         "icon": null
       },
       {
@@ -67,39 +47,23 @@
       {
         "name": "NLP",
         "icon": null
+      },
+      {
+        "name": "Guardrails",
+        "icon": null
       }
     ],
-    "Data Science & AI": [
-      {
-        "name": "TensorFlow",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
-      },
+    "ML & Computer Vision": [
       {
         "name": "PyTorch",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"
+        "icon": null
       },
       {
-        "name": "Scikit-Learn",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"
+        "name": "TensorFlow",
+        "icon": null
       },
       {
-        "name": "Pandas",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"
-      },
-      {
-        "name": "NumPy",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"
-      },
-      {
-        "name": "Power BI",
-        "icon": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg"
-      },
-      {
-        "name": "Plotly",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg"
-      },
-      {
-        "name": "Seaborn",
+        "name": "scikit-learn",
         "icon": null
       },
       {
@@ -109,83 +73,59 @@
       {
         "name": "Keras",
         "icon": null
-      }
-    ],
-    "Cloud & Tools": [
-      {
-        "name": "AWS",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
       },
       {
-        "name": "Hadoop",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg"
-      },
-      {
-        "name": "Git",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
-      },
-      {
-        "name": "Linux",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
-      },
-      {
-        "name": "Flask",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"
-      },
-      {
-        "name": "Streamlit",
-        "icon": "https://streamlit.io/images/brand/streamlit-mark-color.svg"
-      },
-      {
-        "name": "FastAPI",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
-      },
-      {
-        "name": "Jupyter",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"
-      },
-      {
-        "name": "VS Code",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+        "name": "Grad-CAM",
+        "icon": null
       },
       {
         "name": "TensorFlow Lite",
         "icon": null
       }
     ],
-    "IoT & Embedded Systems": [
+    "Data & Deployment": [
       {
-        "name": "ESP32",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg"
-      },
-      {
-        "name": "Flutter",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
-      },
-      {
-        "name": "MQTT",
-        "icon": "https://mqtt.org/assets/img/mqtt-logo-transp.svg"
-      }
-    ],
-    "Soft Skills": [
-      {
-        "name": "Team Leadership",
+        "name": "Python",
         "icon": null
       },
       {
-        "name": "Problem Solving",
+        "name": "SQL",
         "icon": null
       },
       {
-        "name": "Team Collaboration",
+        "name": "PostgreSQL",
         "icon": null
       },
       {
-        "name": "Technical Communication",
+        "name": "Pandas",
         "icon": null
       },
       {
-        "name": "Critical Thinking",
+        "name": "NumPy",
+        "icon": null
+      },
+      {
+        "name": "FastAPI",
+        "icon": null
+      },
+      {
+        "name": "Flask",
+        "icon": null
+      },
+      {
+        "name": "Streamlit",
+        "icon": null
+      },
+      {
+        "name": "AWS",
+        "icon": null
+      },
+      {
+        "name": "Git",
+        "icon": null
+      },
+      {
+        "name": "Linux",
         "icon": null
       }
     ]
@@ -193,7 +133,7 @@
   "projects": [
     {
       "title": "Hujja — Intelligent Legal Operations Platform (Graduation Project)",
-      "description": "Team Leader and AI Team Leader for an Arabic-first legal operations platform for Egyptian law firms: source-verifiable AI legal research over Egyptian legislation and court judgments, Arabic OCR document management, drafting and case-analysis agents, legislative-change alerts, and lawyer review of every AI output. Project I — research, comparative analysis of legal AI systems, requirements and architecture — is complete; implementation and evaluation are under way in Project II with a planned FastAPI + LangGraph + PostgreSQL/pgvector AI service.",
+      "description": "Team Leader and AI Team Leader (8-member team) for an Arabic-first legal operations platform for Egyptian law firms: source-verifiable AI legal research over Egyptian legislation and judgments, Arabic OCR document management, drafting/case-analysis agents, legislative-change alerts, and lawyer review of AI outputs. Project I (research, comparative analysis, requirements, architecture) is complete; Project II implementation is under way with a planned Angular + ASP.NET Core + FastAPI/LangGraph + PostgreSQL/pgvector stack on AWS.",
       "technologies": [
         "Python",
         "FastAPI",
@@ -208,24 +148,8 @@
       "github_url": null,
       "demo_url": null,
       "image": null,
-      "date": "2026-12"
-    },
-    {
-      "title": "Traffic Sign Recognition — 43 Classes",
-      "description": "Team capstone building an end-to-end GTSRB classifier: benchmarked classical ML against deep learning, then quantized the best model to TensorFlow Lite — the Int8 build is 254 KB and runs at 1.9 ms per image (519 images/s) at 97.08% Top-1. My scope: EDA and data preparation, classical baselines (HOG+SVM 63.2%), transfer learning with MobileNetV3-Small (90.8% Top-1), the evaluation suite (Top-5, robustness, latency, throughput), Grad-CAM explanations and the Streamlit app.",
-      "technologies": [
-        "Python",
-        "TensorFlow",
-        "Keras",
-        "scikit-learn",
-        "TensorFlow Lite",
-        "Grad-CAM",
-        "Streamlit"
-      ],
-      "github_url": "https://github.com/ezz-eldin-emad/traffic-sign-recognition",
-      "demo_url": "https://intelligent-traffic-sign-recognition-system.streamlit.app",
-      "image": null,
-      "date": "2026-09"
+      "date": "2026-12",
+      "featured": true
     },
     {
       "title": "Medical Agentic RAG Assistant",
@@ -243,10 +167,44 @@
       "github_url": "https://github.com/ezz-eldin-emad/medical-agentic-rag",
       "demo_url": "https://medical-agentic-rag-sandy.vercel.app",
       "image": null,
-      "date": "2026-09"
+      "date": "2026-09",
+      "featured": true
     },
     {
-      "_comment": "Each project: title, description, technologies array, github_url, demo_url (optional), image (optional path to assets/images/)",
+      "title": "Traffic Sign Recognition — 43 Classes",
+      "description": "End-to-end 43-class GTSRB system comparing classical ML, a custom CNN, and MobileNetV3-Small transfer learning: 96.97% Top-1 accuracy and 95.78% Macro F1, evaluating Top-5 accuracy, robustness, latency, and throughput. TensorFlow Lite Float16/Int8 models (475 KB / 254 KB) served via Streamlit with Top-3 predictions and Grad-CAM explanations.",
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "scikit-learn",
+        "TensorFlow Lite",
+        "Grad-CAM",
+        "Streamlit"
+      ],
+      "github_url": "https://github.com/ezz-eldin-emad/traffic-sign-recognition",
+      "demo_url": "https://intelligent-traffic-sign-recognition-system.streamlit.app",
+      "image": null,
+      "date": "2026-09",
+      "featured": true
+    },
+    {
+      "title": "Egypt & KSA Job Market Analysis",
+      "description": "Scraped and processed 9,500+ job listings from Bayt.com across Egypt and Saudi Arabia through an automated SQL pipeline, uncovering seasonal hiring trends and high-growth sectors. Built 12 interactive visualizations per market with Plotly and Seaborn, plus a cross-market comparison.",
+      "technologies": [
+        "Python",
+        "SQL Server",
+        "Streamlit",
+        "Plotly",
+        "Seaborn"
+      ],
+      "github_url": "https://github.com/ezz-eldin-emad/Job-Market-Insights-analysis",
+      "demo_url": "https://job-market-insights-analysis.streamlit.app",
+      "image": "assets/images/project-jobs.jpg",
+      "date": "2025-05",
+      "featured": true
+    },
+    {
       "title": "HR Employee Attrition Analysis Dashboard",
       "description": "Analyzed 1,470 employees to identify high-risk groups and retention factors. Discovered that Sales Representatives had 39.8% attrition and overtime workers 30.5%. Used DAX correlation analysis to uncover 5 key retention factors contributing to 16.12% overall attrition rate.",
       "technologies": [
@@ -256,8 +214,9 @@
       ],
       "github_url": "https://github.com/DataMentes/hr-employee-attrition-analysis",
       "demo_url": null,
-      "image": "assets/images/project-hr.jpg",
-      "date": "2025-11"
+      "image": null,
+      "date": "2025-11",
+      "featured": false
     },
     {
       "title": "Fashion MNIST Classifier",
@@ -271,8 +230,9 @@
       ],
       "github_url": "https://github.com/ezz-eldin-emad/fashion-mnist-classifier-dense",
       "demo_url": "https://fashion-mnist-classifier-dense.streamlit.app",
-      "image": "assets/images/project-fashion.jpg",
-      "date": "2025-06"
+      "image": null,
+      "date": "2025-06",
+      "featured": false
     },
     {
       "title": "IoT Smart Pet Care System",
@@ -288,28 +248,13 @@
       ],
       "github_url": "https://github.com/DataMentes/Smart-Pet-Care-System",
       "demo_url": null,
-      "image": "assets/images/project-iot.jpg",
-      "date": "2025-08"
-    },
-    {
-      "title": "Job Market Analysis",
-      "description": "Scraped and processed 9,500+ job listings from Bayt.com across Egypt and Saudi Arabia through an automated SQL pipeline, uncovering seasonal hiring trends and high-growth sectors. Built 12 interactive visualizations per market with Plotly and Seaborn, plus a cross-market comparison.",
-      "technologies": [
-        "Python",
-        "SQL Server",
-        "Streamlit",
-        "Plotly",
-        "Seaborn"
-      ],
-      "github_url": "https://github.com/ezz-eldin-emad/Job-Market-Insights-analysis",
-      "demo_url": "https://job-market-insights-analysis.streamlit.app",
-      "image": "assets/images/project-jobs.jpg",
-      "date": "2025-05"
+      "image": null,
+      "date": "2025-08",
+      "featured": false
     }
   ],
   "education": [
     {
-      "_comment": "Education entries: degree, institution, location, start_date, end_date (null = present), description, gpa (optional)",
       "degree": "Bachelor of Science in Computing and Data Science",
       "institution": "Alexandria University",
       "location": "Alexandria, Egypt",
@@ -353,7 +298,6 @@
       ]
     },
     {
-      "_comment": "Work experience and training: title, company, location, start_date (YYYY-MM), end_date (null = present), description (array of bullet points), technologies",
       "title": "Field Training – IoT Systems Development",
       "company": "Alexandria University, Faculty of Computing and Data Science",
       "location": "Egypt",
@@ -377,7 +321,6 @@
   ],
   "certifications": [
     {
-      "_comment": "Certifications: name, issuer, issue_date, expiry_date (optional), credential_id (optional), credential_url (optional)",
       "name": "Machine Learning Specialization",
       "issuer": "Stanford University & Coursera",
       "issue_date": "2024",
