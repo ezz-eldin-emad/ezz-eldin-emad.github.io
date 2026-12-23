@@ -1,21 +1,19 @@
 /**
- * Contact Form — Formspree integration with client-side validation
- * Replace YOUR_FORM_ID below with your Formspree form ID.
+ * Contact Form — FormSubmit integration with client-side validation
  *
- * To get a Formspree form ID:
- * 1. Sign up free at https://formspree.io
- * 2. Create a new form
- * 3. Copy the form endpoint (e.g. https://formspree.io/f/xyzabcde)
- * 4. Paste the ID part (xyzabcde) below
+ * Free, no signup: submissions are emailed to the address in FORMSUBMIT_URL
+ * via https://formsubmit.co (AJAX endpoint).
+ *
+ * One-time activation: the first submission triggers an activation email
+ * to that inbox. Click the activation link in it once, and every later
+ * submission is delivered. Until activated, FormSubmit replies with
+ * success:"false" and the visitor sees the direct-email fallback message.
  */
 
 (function () {
     'use strict';
 
-    // ========== CONFIGURE THIS ==========
-    var FORMSPREE_ID = 'mgolywld'; // Replace with your Formspree form ID
-    var FORMSPREE_URL = 'https://formspree.io/f/' + FORMSPREE_ID;
-    // =====================================
+    var FORMSUBMIT_URL = 'https://formsubmit.co/ajax/ezz.eldin.emad@outlook.com';
 
     function initContactForm() {
         var form = document.getElementById('contact-form');
@@ -107,20 +105,14 @@
                 return;
             }
 
-            // Check if Formspree is configured
-            if (FORMSPREE_ID === 'YOUR_FORM_ID') {
-                showFormStatus('Contact form is not configured yet. Please set up Formspree — see README for instructions.', 'error');
-                return;
-            }
-
             // Disable button, show loading
             submitBtn.disabled = true;
             submitText.classList.add('hidden');
             submitLoading.classList.remove('hidden');
             formMessage.classList.add('hidden');
 
-            // Submit via Formspree
-            fetch(FORMSPREE_URL, {
+            // Submit via FormSubmit (free AJAX endpoint, no signup)
+            fetch(FORMSUBMIT_URL, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -131,23 +123,28 @@
                     email: formData.email,
                     _subject: formData.subject,
                     message: formData.message,
-                    _gotcha: '' // Formspree honeypot
+                    _template: 'table',
+                    _captcha: 'false',
+                    _honey: '' // FormSubmit honeypot
                 })
             })
                 .then(function (response) {
-                    if (response.ok) {
-                        showFormStatus('Message sent successfully! I\'ll get back to you soon.', 'success');
-                        form.reset();
-                        clearFormErrors(form);
-                    } else {
-                        return response.json().then(function (data) {
-                            throw new Error(data.error || 'Failed to send message');
-                        });
-                    }
+                    return response.json().catch(function () { return {}; }).then(function (data) {
+                        // FormSubmit can return HTTP 200 with success:"false"
+                        // (e.g. the form still needs one-time activation).
+                        if (response.ok && (data.success === true || data.success === 'true')) {
+                            showFormStatus('Message sent successfully! I\'ll get back to you soon.', 'success');
+                            form.reset();
+                            clearFormErrors(form);
+                        } else {
+                            console.error('FormSubmit:', data.message || ('HTTP ' + response.status));
+                            showFormStatus('Failed to send message. Please try again or email me directly at ezz.eldin.emad@outlook.com.', 'error');
+                        }
+                    });
                 })
                 .catch(function (err) {
                     console.error('Contact form error:', err);
-                    showFormStatus('Failed to send message. Please try again or email me directly.', 'error');
+                    showFormStatus('Failed to send message. Please try again or email me directly at ezz.eldin.emad@outlook.com.', 'error');
                 })
                 .finally(function () {
                     submitBtn.disabled = false;
