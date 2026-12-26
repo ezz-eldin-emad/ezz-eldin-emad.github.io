@@ -62,7 +62,6 @@ I work in Python, SQL, TensorFlow, PyTorch and scikit-learn, and ship through St
 ### 🔧 IoT & Embedded Systems
 
 ![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white)
 
 ### 🧰 Development Tools
